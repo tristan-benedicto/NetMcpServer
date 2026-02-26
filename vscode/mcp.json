@@ -1,0 +1,14 @@
+{
+	"servers": {
+		"my-mcp-server-7546fd92": {
+			"type": "stdio",
+			"command": "dotnet",
+			"args": [
+				"run",
+				"--project",
+				"C:\\Users\\TristanBenedicto\\source\\repos\\MyMCP\\MyMCP.csproj"
+			]
+		}
+	},
+	"inputs": []
+}
